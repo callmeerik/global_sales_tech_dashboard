@@ -9,7 +9,7 @@ The main objective is to present key business metrics through a clean and intera
 
 ## Dashboard Preview
 
-![Dashboard Preview](./images/dashboard.jpg)
+![Dashboard Preview](./images/dashboard.png)
 
 ## Data Preparation
 
